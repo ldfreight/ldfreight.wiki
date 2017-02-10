@@ -1,1 +1,2 @@
-# [[process to install shared library]]
+* [[process to install shared library]]
+
